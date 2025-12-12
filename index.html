@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg mb-3 rounded-5">
+        <div class="container-fluid d-flex justify-content-between">
+            <div class="d-flex flex-nowrap d-sm-flex">
+                <a class="navbar-brand bg" href="#">Navbar</a>
+                <form class="form d-flex" role="search">
+                    <input class="form-control me-2 rounded-5 d-none d-lg-block" type="search" placeholder="Search products.."
+                        aria-label="Search" />
+                    <button class="btn  btn-outline-success bg-black text-white border-0 rounded-circle" type="submit"><i
+                            class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+            </div>
+            <div class="d-flex justify-content-end gap-2">
+                <button class="btn bg-white text-black border-0 rounded-circle" type="submit">
+                    <i class="fa-solid fa-cart-flatbed"></i>
+                </button>
+                <button class="btn bg-white text-danger border-0 rounded-circle" type="submit">
+                    <i class="fa-solid fa-heart"></i>
+                </button>
+                <div class="input-group d-flex bg-white rounded-5 w-50 flex-nowrap">
+                    <input type="text" class="form-control rounded-5 border-0 w-auto d-none d-sm-block" readonly
+                        placeholder="Soumaya Bouazza" aria-label="Username" aria-describedby="basic-addon1">
+                    <span class="input-group-text bg-white border-opacity-10 rounded-5" id="basic-addon1">
+                        <i class="fa-solid fa-user"></i>
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="hero ">
+        <div class="hero_content rounded-5 p-3 ps-4 d-flex  justify-content-between">
+            <div class="hero_content_text d-flex flex-column gap-3">
+                <span class="bg-light rounded-4 p-1 align-items-center gap-2" style="width:fit-content;"><i
+                        class="fa-brands fa-soundcloud"></i><small>Music is
+                        Classic</small></span>
+                <h1>Sequoia Inspiring <br>Musico. </h1>
+                <div class="d-flex gap-1 d-none d-lg-inline-flex">
+                    <div class="align-self-center">
+                        <i class="fa-solid fa-0"></i>
+                        <i class="fa-solid fa-1"></i>
+                    </div>
+                    <div class="arrow align-self-center"></div>
+                    <span class="d-flex flex-md-column">
+                        <h6>Clear Sounnds<br></h1>
+                            <small class="gray">Making your dream music come true <br>
+                                stay with Sequios Sounds!
+                            </small>
+                    </span>
+                </div>
+                <a href="#" class="text-decoration-none pt-5">
+                    <div class="input-group d-flex bg-warning rounded-5 w-50 flex-nowrap">
+                        <input type="text" class="form-control rounded-5 border-0 w-auto bg-transparent" readonly
+                            placeholder="view All Products" aria-label="Username" aria-describedby="basic-addon1">
+                        <span class="input-group-text bg-black border-0 rounded-5" id="basic-addon1">
+                            <i class="fa-solid fa-magnifying-glass-arrow-right text-light"></i>
+                        </span>
+                    </div>
+                </a>
+                <div class=" d-flex flex-lg-row d-none d-lg-inline-flex  mt-auto gap-3 gray ">
+                    <p>Follow us on: </p>
+                    <i class="fa-brands fa-twitter rounded-circle d-flex justify-content-center align-items-center bg-light"
+                        style="width: 35px; height: 35px;"></i>
+                    <i class="fa-brands fa-square-instagram rounded-circle bg-light d-flex justify-content-center align-items-center"
+                        style="width: 35px; height: 35px;"></i>
+                    <i class="fa-brands fa-tiktok rounded-circle bg-light d-flex justify-content-center align-items-center "
+                        style="width: 35px; height: 35px;"></i>
+                    <i class="fa-brands fa-facebook rounded-circle bg-light d-flex justify-content-center align-items-center "
+                        style="width: 35px; height: 35px;"></i>
+                </div>
+            </div>
+            <div class="hero-bubble position-relative">
+                <div class="bubble bubble1"></div>
+                <div class="bubble bubble2"></div>
+                <div class="bubble bubble3"></div>
+                <div class="bubble bubble4"></div>
+                <div class="bubble bubble5"></div>
+                <div class="bubble bubble6"></div>
+                <div class="hero-bubbles">
+                    <div class="curved-line line1"></div>
+                    <div class="curved-line line2"></div>
+                </div>
+
+
+                <img class="img-fluid object-fit-cover position-relative" src="images/headphone-removebg-preview.png" alt="">
+            </div>
+        </div>
+        <div class="hero_color rounded-5 p-3 d-flex flex-column">
+            <h4>Popular Colors</h4>
+            <div class="btn-group d-flex gap-2 align-self-center m-auto align-content-between" role="group"
+                aria-label="Basic mixed styles example">
+                <button type="button" class="btn btn-danger"></button>
+                <button type="button" class="btn btn-warning"></button>
+                <button type="button" class="btn btn-success"></button>
+                <button type="button" class="btn btn-success"></button>
+                <button type="button" class="btn btn-success"></button>
+            </div>
+        </div>
+        <div class="hero_gear rounded-5 d-flex">
+            <p class="p-3">New Gen <br> X-Bud</p>
+            <img class="img-fluid object-fit-cover gear_img "
+                src="images/gears/photo-1726440090576-459938e2258a-removebg-preview.png" alt="airpod">
+        </div>
+        <div class="hero_product rounded-5 p-2 position-relative">
+            <div class="heart position-absolute rounded-circle d-none d-lg-flex">
+                <i class="fa-solid fa-heart " style="color: #ff0000;"></i>
+            </div>
+            <div class="d-none d-lg-flex">
+                <h2>More product</h2>
+                <p class="gray ">460 plus items</p>
+            </div>
+            <div class="hero_product_img justify-content-around">
+                <img class="img-fluid img_product rounded-4" src="images/hero_product/1.jpg" alt="">
+                <img class="img-fluid img_product rounded-4" src="images/hero_product/2.jpg" alt="">
+                <img class="img-fluid img_product rounded-4" src="images/hero_product/3.jpg" alt="">
+            </div>
+        </div>
+        <div
+            class="hero_views rounded-5 d-lg-flex flex-column justify-content-center align-items-center gap-2 position-relative">
+            <div class="avatars-wrapper position-relative">
+                <img src="images/reviews_icons/man.png" class="icons-reviews icone-1" alt="man avatar">
+                <img src="images/reviews_icons/woman.png" class="icons-reviews icone-2" alt="woman avatar">
+                <img src="images/reviews_icons/user.png" class="icons-reviews icone-3" alt="user avatar">
+            </div>
+
+            <div
+                class="rounded-circle bg-success d-flex flex-column justify-content-center align-items-center stat-circle">
+                <h1 class="text-light">5m+</h1>
+                <p class="gray m-0">Downloads</p>
+            </div>
+
+            <div class="rounded-2 bg-light d-flex align-items-center justify-content-center rev">
+                <p class="m-0">4.6 reviews</p>
+            </div>
+        </div>
+
+        <div class="hero_populars rounded-5 d-flex p-2 border-dark d-none d-lg-flex">
+            <div class="d-flex flex-column">
+                <div class="rounded-2 d-flex border-dark">
+                    <i class="fa-solid fa-heart " style="color: #ff0000;"></i>
+                    <p>Popular</p>
+                </div>
+                <span>Listening Has <br>Been Released</span>
+                <div class="avatars-wrapper position-relative">
+                    <img src="images/reviews_icons/man.png" class="icons-reviews icone-1" alt="man avatar">
+                    <img src="images/reviews_icons/woman.png" class="icons-reviews icone-2" alt="woman avatar">
+                    <img src="images/reviews_icons/user.png" class="icons-reviews icone-3" alt="user avatar">
+                </div>
+            </div>
+            <div>
+                <a href="#">
+                    <img src="images/populars/bob-kozel-MpFExTGI49Q-unsplash-removebg-preview.png" class="img-fluid"
+                        alt=""></a>
+                <i class="fa-sharp-duotone fa-thin fa-arrow-down-long fa-rotate-180 fa-sm pointer"></i>
+            </div>
+        </div>
+        <div class="hero_boosted rounded-5 position-relative d-flex flex-column">
+            <a class="text-decoration-none" href="#">
+                <img src="images/boosted/minh-pham-HI6gy-p-WBI-unsplash-removebg-preview.png"
+                    class="img-fluid object-fit-cover w-100 h-100 object-position-top d-block boosted_img" alt="">
+                <i class="fa-sharp-duotone fa-thin fa-arrow-down-long fa-rotate-180"></i>
+                <span class="boosted_text ">
+                    <h5>Light Gray Surface <br> Headphone</h5>
+                    <small>Boosted with bass</small>
+
+                </span>
+            </a>
+        </div>
+    </section>
+    <main class="d-flex p-lg-2 mt-4">
+        <aside class="col-12 col-md-4 col-lg-3
+        aside d-flex flex-column gap-3 rounded-5 bg-light justify-content-center shadow-sm pt-4">
+            <ul>
+                <div class="latest">
+                <li class="fw-bold text-uppercase fs-6 text-secondary d-none d-lg-flex">Explore the latest audio collections</li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex"
+                        href=""><i class="fa-solid fa-headphones align-self-center"></i><p>Headphones</p></a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex"
+                        href=""><i class="fa-brands fa-earlybirds align-self-center"></i><p>Earbuds</p></a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex"
+                        href=""><i class="fa-brands fa-speaker-deck align-self-center"></i><p>Speakers</p></a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex" href=""><i class="fa-solid fa-toolbox align-self-center"></i><p>Studio
+                        Equipment</p></a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex"
+                        href=""><i class="fa-solid fa-microphone align-self-center"></i><p>Microphones</p></a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex"
+                        href=""><i class="fa-solid fa-swatchbook align-self-center"></i><p>Accessories</p></a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex" href=""><i class="fa-solid fa-hand-peace align-self-center"></i><p>New
+                        Arrivals</p></a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none d-flex" href=""><i class="fa-solid fa-ranking-star align-self-center"></i><p>Best
+                        Sellers</p></a></li>
+                </div>
+                <div class="featured">
+                    <li class="fw-bold text-uppercase fs-6 text-secondary">Featured Collection</li>
+
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none" href="#">Limited
+                        Edition Headphones</a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none"
+                        href="#">Trending Wireless Earbuds</a></li>
+
+                <li class="fw-bold text-uppercase fs-6 text-secondary">Filter by Price</li>
+
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none" href="#">Under
+                        $50</a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none" href="#">$50
+                        – $150</a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none" href="#">$150 –
+                        $300</a></li>
+                <li class="list-unstyled hover-bg-light rounded-3 px-1"><a class="text-decoration-none" href="#">Above
+                        $300</a></li>
+                </div>
+
+            </ul>
+        </aside>
+        <div class="products row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 ms-3">
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <div class="c_img overflow-hidden">
+                        <img class="img-fluid w-100 object-fit-cover h-100 w-100 d-block"
+                            src="images/card_products/premium_photo-1679513691485-711d030f7e94-removebg-preview.png"
+                            alt="">
+                    </div>
+                    <div class="card_body d-flex flex-column m-3">
+                        <h5 class="c-title fs-6 fw-semibold mb-1">Airbods Max</h5>
+                        <p class="c_text text-muted small mb-2">a perfect balance of exhilarating high-fidelity audio
+                            and the effortless magic of Airbods.</p>
+                    </div>
+                    <div class="c_choice d-flex justify-content-around p-3">
+                        <select class="form-select " aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                        <select class="form-select" aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                    </div>
+                    <div class="price d-flex justify-content-around mt-5 mb-3">
+                        <span>$ 549</span>
+                        <div class="c-basket p-1">
+                            <a class="text-decoration-none text-black fw-bold" href=""><span>+ <i
+                                        class="fa-solid fa-basket-shopping"></i> Add to card</span></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <div class="c_img overflow-hidden">
+                        <img class="img-fluid w-100 object-fit-cover h-100 w-100 d-block"
+                            src="images/card_products/premium_photo-1679513691485-711d030f7e94-removebg-preview.png"
+                            alt="">
+                    </div>
+                    <div class="card_body d-flex flex-column m-3">
+                        <h5 class="c-title fs-6 fw-semibold mb-1">Airbods Max</h5>
+                        <p class="c_text text-muted small mb-2">a perfect balance of exhilarating high-fidelity audio
+                            and the effortless magic of Airbods.</p>
+                    </div>
+                    <div class="c_choice d-flex justify-content-around p-3">
+                        <select class="form-select " aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                        <select class="form-select" aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                    </div>
+                    <div class="price d-flex justify-content-around mt-5 mb-3">
+                        <span>$ 549</span>
+                        <div class="c-basket p-1">
+                            <a class="text-decoration-none text-black fw-bold" href=""><span>+ <i
+                                        class="fa-solid fa-basket-shopping"></i> Add to card</span></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <div class="c_img overflow-hidden">
+                        <img class="img-fluid w-100 object-fit-cover h-100 w-100 d-block"
+                            src="images/card_products/premium_photo-1679513691485-711d030f7e94-removebg-preview.png"
+                            alt="">
+                    </div>
+                    <div class="card_body d-flex flex-column m-3">
+                        <h5 class="c-title fs-6 fw-semibold mb-1">Airbods Max</h5>
+                        <p class="c_text text-muted small mb-2">a perfect balance of exhilarating high-fidelity audio
+                            and the effortless magic of Airbods.</p>
+                    </div>
+                    <div class="c_choice d-flex justify-content-around p-3">
+                        <select class="form-select " aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                        <select class="form-select" aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                    </div>
+                    <div class="price d-flex justify-content-around mt-5 mb-3">
+                        <span>$ 549</span>
+                        <div class="c-basket p-1">
+                            <a class="text-decoration-none text-black fw-bold" href=""><span>+ <i
+                                        class="fa-solid fa-basket-shopping"></i> Add to card</span></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <div class="c_img overflow-hidden">
+                        <img class="img-fluid w-100 object-fit-cover h-100 w-100 d-block"
+                            src="images/card_products/premium_photo-1679513691485-711d030f7e94-removebg-preview.png"
+                            alt="">
+                    </div>
+                    <div class="card_body d-flex flex-column m-3">
+                        <h5 class="c-title fs-6 fw-semibold mb-1">Airbods Max</h5>
+                        <p class="c_text text-muted small mb-2">a perfect balance of exhilarating high-fidelity audio
+                            and the effortless magic of Airbods.</p>
+                    </div>
+                    <div class="c_choice d-flex justify-content-around p-3">
+                        <select class="form-select " aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                        <select class="form-select" aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                    </div>
+                    <div class="price d-flex justify-content-around mt-5 mb-3">
+                        <span>$ 549</span>
+                        <div class="c-basket p-1">
+                            <a class="text-decoration-none text-black fw-bold" href=""><span>+ <i
+                                        class="fa-solid fa-basket-shopping"></i> Add to card</span></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <div class="c_img overflow-hidden">
+                        <img class="img-fluid w-100 object-fit-cover h-100 w-100 d-block"
+                            src="images/card_products/premium_photo-1679513691485-711d030f7e94-removebg-preview.png"
+                            alt="">
+                    </div>
+                    <div class="card_body d-flex flex-column m-3">
+                        <h5 class="c-title fs-6 fw-semibold mb-1">Airbods Max</h5>
+                        <p class="c_text text-muted small mb-2">a perfect balance of exhilarating high-fidelity audio
+                            and the effortless magic of Airbods.</p>
+                    </div>
+                    <div class="c_choice d-flex justify-content-around p-3">
+                        <select class="form-select " aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                        <select class="form-select" aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                    </div>
+                    <div class="price d-flex justify-content-around mt-5 mb-3">
+                        <span>$ 549</span>
+                        <div class="c-basket p-1">
+                            <a class="text-decoration-none text-black fw-bold" href=""><span>+ <i
+                                        class="fa-solid fa-basket-shopping"></i> Add to card</span></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden">
+                    <div class="c_img overflow-hidden">
+                        <img class="img-fluid w-100 object-fit-cover h-100 w-100 d-block"
+                            src="images/card_products/premium_photo-1679513691485-711d030f7e94-removebg-preview.png"
+                            alt="">
+                    </div>
+                    <div class="card_body d-flex flex-column m-3">
+                        <h5 class="c-title fs-6 fw-semibold mb-1">Airbods Max</h5>
+                        <p class="c_text text-muted small mb-2">a perfect balance of exhilarating high-fidelity audio
+                            and the effortless magic of Airbods.</p>
+                    </div>
+                    <div class="c_choice d-flex justify-content-around p-3">
+                        <select class="form-select " aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                        <select class="form-select" aria-label="Default select example">
+                            <option selected>Green</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>
+                    </div>
+                    <div class="price d-flex justify-content-around mt-5 mb-3">
+                        <span>$ 549</span>
+                        <div class="c-basket p-1">
+                            <a class="text-decoration-none text-black fw-bold" href=""><span>+ <i
+                                        class="fa-solid fa-basket-shopping"></i> Add to card</span></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+</body>
+
+</html>

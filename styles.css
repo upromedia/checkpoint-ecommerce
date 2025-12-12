@@ -1,0 +1,401 @@
+*{
+    margin: 0;
+    text-decoration: none;
+
+}
+.gray{
+    color:#808080;
+}
+body{
+    background-color: #D2DDDE;
+    margin: 20px 30px;
+}
+nav{
+    background-color: #EAEFF0;
+}
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 25% 1fr 1fr;
+    grid-template-rows: 20vh 25vh 30vh auto;
+    grid-template-areas: 
+    "content content content color"
+    "content content content gear"
+    "content content content boosted"
+    "product views populars boosted";
+    gap: 2vw;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+
+/**Styliser le centre de la partie header*/
+.hero_content{
+    grid-area: content;
+    background-color: #EAEFF0;
+   
+}
+
+.arrow {
+    width: 150%;
+    height: 1.5%;
+    background: black;
+    position: relative;
+}
+
+.arrow::after {
+    content: "";
+    position: absolute;
+    top: -0.40rem;
+    right: -2%;
+    border-top: 0.5rem solid transparent;
+    border-bottom: 0.5rem solid transparent;
+    border-left: 0.5rem solid black;
+} 
+
+/* .hero-bubble {
+    width: 50rem;   
+    height: auto;  
+
+} */
+
+/* Style général des bulles */
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+}
+
+/* Bulle  (en haut à gauche) */
+.bubble1 {
+    width: 2em;
+    height: 2em;
+    background: radial-gradient(circle at right, #f1f0ef, #777471);
+    top: 5em;
+    left: rem;
+}
+
+/* bubble en haut à droite*/
+.bubble3 {
+    width: 1em;
+    height: 1em;
+    background: radial-gradient(circle at left, #d6d8d8, #474747);
+    top: 5em;
+    right: 4em;
+}
+
+/* Bulle lieu/bleu foncé (à droite au mileu) */
+.bubble2 {
+    width: 2em;
+    height: 2em;
+    background: radial-gradient(circle at right, rgb(149, 149, 243), rgb(2, 2, 37));
+    top: 15em;
+    right: 3em;
+}
+
+
+
+/* bubble au mileu*/
+.bubble4 {
+    width: 1em;
+    height: 1em;
+    background: radial-gradient(circle at right,#d3cfcf , #000000);
+    bottom: 15em;
+    left: 20em;
+}
+
+/*bubble right bas*/
+.bubble5 {
+    width: 2em;
+    height: 2em;
+    background: radial-gradient(circle at left, #e2e2e2, #4e4f50);
+    bottom: 3em;
+    right: 5em;
+}
+
+/*bubble left bas*/
+.bubble6 {
+    width: 3em;
+    height: 3em;
+    background: radial-gradient(circle at right, #ecf7f7, #3d3d3d);
+    bottom: 5em;
+    left: 3em;
+}
+
+/* .hero-bubbles{
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translate(-50%);
+    width: 300px;
+    height: 100px;
+    pointer-events: none;
+}
+.curved-line{
+    position: absolute;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(to right,rgba(140, 180, 255, 0), #383669, rgba(171, 165, 255, 0));
+    border-radius: 50%/100%;
+}
+.line1{
+    top: 0;
+    transform: rotate(-5deg);
+} */
+
+
+
+.hero_color{
+    grid-area: color;
+    background-color: #EAEFF0;
+}
+.hero_gear{
+    grid-area: gear;
+    background-color: #EAEFF0;
+}
+.gear_img{
+    width: 60%;
+    height: auto;
+}
+.hero_product{
+    grid-area: product;
+    background-color: #EAEFF0;
+}
+.img_product{
+    width: 80px;
+    height: auto;
+}
+.heart{
+    top:15px;
+    right: 15px;
+    background-color: #EAEFF0 ;
+}
+
+
+/*css de la partie reviews de hero*/
+.hero_views{
+
+    grid-area: views;
+    background-color: #EAEFF0;
+}
+/* wrapper qui contient les avatars */
+.avatars-wrapper {
+  width: 155px;          
+  height: 60px;         
+  position: relative;    
+  display: block;
+}
+
+/* style commun avatars */
+.icons-reviews {
+  position: absolute;    
+  width: 65px;          
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;    
+  border: 3px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  background: #ddd;     
+  display: block;
+  z-index: 2;
+}
+
+/* positions (ajuste les left si tu veux plus ou moins de chevauchement) */
+.icone-1 { left: 0;    top: 5px; z-index: 1; }
+.icone-2 { left: 35px; top: 5px; z-index: 3; }
+.icone-3 { left: 70px; top: 5px; z-index: 2; }
+
+/* cercle 5m+ (déjà correct mais centralisé ici) */
+.stat-circle {
+  width: 120px;
+  height: 120px;
+}
+.rev{
+    position: absolute;
+    width: 100px;
+    height: auto;
+    bottom: 3px;
+}
+
+/* petites sécurités : s'il y a des conflits bootstrap */
+.avatars-wrapper .icons-reviews.w-25 { width: 55px !important; }
+
+/* Responsive : réduire les avatars sur petits écrans */
+@media (max-width: 576px) {
+  .avatars-wrapper { width: 120px; height: 48px; }
+  .icons-reviews { width: 42px; height: 42px; }
+  .icone-2 { left: 30px; }
+  .icone-3 { left: 60px; }
+  .stat-circle { width: 100px; height: 100px; }
+}
+
+
+
+/*css de la partie populars de hero*/
+.hero_populars{
+    grid-area: populars;
+    background-color: #EAEFF0;
+}
+
+
+
+.hero_boosted{
+    grid-area: boosted;
+    background: linear-gradient(to top, white,transparent);
+    
+    overflow: hidden;
+}
+.boosted_img{
+    position: absolute;
+    bottom: 75px;
+    width: 100%;
+    height: 100%;
+    
+}
+.boosted_text{
+    position: absolute;
+    bottom: 0;
+    padding: 15px;
+}
+
+main{
+    display: flex;
+    position: relative;
+   
+}
+aside {
+  position: sticky;
+  top: 20px; /* distance par rapport au haut */
+  height: max-content; /* pour éviter qu'il s'étire */
+}
+aside p{
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+}
+
+.card{
+    /* grid-area: card; */
+     max-width: 300px;
+    width: 400px; 
+}
+.c_img{
+    height: 220px;
+    background-color: #EAEFF0;
+}
+.c-basket{
+    background: linear-gradient(to left, rgb(144, 144, 168), rgb(195, 221, 255));
+}
+
+
+
+
+@media (max-width: 768px) {
+   
+    .hero{
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr repeat(2,25vh) 70vh 20vh;
+        grid-template-areas: 
+    
+    "content content "
+    "color views"
+    "gear gear"
+    "boosted boosted"
+    "product product"
+    ;
+    }
+    .hero_content{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero_content_text a{
+        display: none;
+    }
+    .bubble1 {
+    width: 1.5rem;
+    height: 1.5rem;
+    background: radial-gradient(circle at right, #f1f0ef, #777471);
+    top: 1rem;
+    left: 1rem;
+}
+
+/* bubble en haut à droite*/
+.bubble3 {
+    width: 1em;
+    height: 1em;
+    background: radial-gradient(circle at left, #d6d8d8, #474747);
+    top: 2rem;
+    right: 1rem;
+}
+
+/* Bulle lieu/bleu foncé (à droite au mileu) */
+.bubble2 {
+    width: 1.5em;
+    height: 1.5rem;
+    background: radial-gradient(circle at right, rgb(149, 149, 243), rgb(2, 2, 37));
+    top: 7rem;
+    right: 1em;
+}
+
+
+
+/* bubble au mileu*/
+.bubble4 {
+    width: 1em;
+    height: 1em;
+    background: radial-gradient(circle at right,#d3cfcf , #000000);
+    bottom: 10rem;
+    left: 10rem;
+}
+
+/*bubble right bas*/
+.bubble5 {
+    width: 1.5rem;
+    height: 1.5rem;
+    background: radial-gradient(circle at left, #e2e2e2, #4e4f50);
+    bottom: 3em;
+    right: 1em;
+}
+
+/*bubble left bas*/
+.bubble6 {
+    width: 2rem;
+    height: 2rem;
+    background: radial-gradient(circle at right, #ecf7f7, #3d3d3d);
+    bottom: 5em;
+    left: 0.5em;
+}
+.hero_product .hero_product_img{
+   display: flex;
+   justify-content: space-around;
+   align-content: center;
+   
+   }
+   main{
+    flex-direction: column;
+   }
+   aside{
+    display: flex;
+    z-index: 1000;
+    align-items: center;
+    align-content: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    
+   }
+   aside p{
+    display: none;
+   }
+   aside .featured{
+    display: none;
+   }
+   aside .latest{
+    display: flex;
+   }
+}
+
+
+
